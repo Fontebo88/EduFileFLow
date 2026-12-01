@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><title>Memora — CATUC Bamenda</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary": "#ffffff", "outline-variant": "#c4c6cf", "on-tertiary-fixed": "#271900", "on-background": "#191c1e", "tertiary-fixed-dim": "#f7bd48", "on-secondary-fixed": "#061d2f", "background": "#f7f9fc", "on-secondary": "#ffffff", "inverse-surface": "#2d3133", "on-primary-container": "#87a0cd", "on-tertiary-container": "#ca9621", "tertiary": "#2d1e00", "surface-dim": "#d8dadd", "secondary-container": "#cce2fa", "on-error": "#ffffff", "inverse-on-surface": "#eff1f4", "primary-fixed": "#d6e3ff", "surface-container": "#eceef1", "surface": "#f7f9fc", "on-tertiary-fixed-variant": "#5d4200", "error-container": "#ffdad6", "surface-container-high": "#e6e8eb", "error": "#ba1a1a", "surface-container-highest": "#e0e3e6", "on-primary": "#ffffff", "surface-container-low": "#f2f4f7", "outline": "#74777f", "secondary": "#4c6075", "primary-container": "#1b365d", "on-error-container": "#93000a", "secondary-fixed": "#cfe5fd", "surface-bright": "#f7f9fc", "surface-tint": "#465f88", "on-secondary-fixed-variant": "#34495c", "tertiary-container": "#483200", "surface-container-lowest": "#ffffff", "on-primary-fixed": "#001b3d", "on-primary-fixed-variant": "#2e476f", "inverse-primary": "#aec7f7", "on-secondary-container": "#506579", "secondary-fixed-dim": "#b3c9e0", "on-surface": "#191c1e", "primary": "#002046", "primary-fixed-dim": "#aec7f7", "on-surface-variant": "#44474e", "tertiary-fixed": "#ffdea6", "surface-variant": "#e0e3e6" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "space-md": "0.75rem", "gutter": "1rem", "space-sm": "0.5rem", "margin-tablet": "2rem", "gutter-tablet": "1.5rem", "space-lg": "1.25rem", "space-xl": "2rem", "margin": "1rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["Public Sans"], "headline-xl": ["\"Source Serif 4\""], "code-tracking": ["Public Sans"], "body-sm": ["Public Sans"], "body-md": ["Public Sans"], "label-md": ["Public Sans"], "label-sm": ["Public Sans"], "headline-sm": ["\"Source Serif 4\""], "headline-lg": ["\"Source Serif 4\""], "headline-xl-mobile": ["\"Source Serif 4\""], "body-lg": ["Public Sans"] }, fontSize: { "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-xl": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "600" }], "code-tracking": ["13px", { lineHeight: "18px", letterSpacing: "0.08em", fontWeight: "600" }], "body-sm": ["12px", { lineHeight: "18px", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "label-sm": ["10px", { lineHeight: "14px", letterSpacing: "0.06em", fontWeight: "700" }], "headline-sm": ["18px", { lineHeight: "24px", fontWeight: "600" }], "headline-lg": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-xl-mobile": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "600" }], "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }] } } } };</script><style>@layer base { html, body { width: 100vw; margin: 0; padding: 0; } body { overscroll-behavior-y: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen antialiased selection:bg-secondary-container selection:text-on-secondary-container"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-20 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shrink-0 shadow-sm"><span class="material-symbols-outlined text-[22px]">account_balance</span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold leading-none truncate">Memora</span><span class="material-symbols-outlined text-on-tertiary-container text-[16px] shrink-0" title="Verified Institutional Seal">verified</span></div><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary truncate mt-0.5">CATUC Bamenda • Big Mankon</span><span class="font-body-sm text-[11px] text-on-surface-variant truncate">A.Y. 2026-2027 • Semester 1</span></div></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Search Archive and Records" class="w-11 h-11 flex items-center justify-center text-secondary hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><button aria-label="Scan Institutional QR Verification Token" class="w-11 h-11 flex items-center justify-center text-secondary hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">qr_code_scanner</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1 shadow-sm shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-8">
+<div class="px-gutter pt-space-md pb-space-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-xs">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-primary tracking-tight font-bold">Student Requests Queue</span>
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container">
+<span class="w-2 h-2 rounded-full bg-surface-tint"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">PORTAL.CATUC.ORG SYNCHRONIZED</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+<span>Big Mankon Campus • Active Processing &amp; Dispatch</span>
+</div>
+</div>
+<div class="px-gutter py-space-sm">
+<div class="grid grid-cols-3 gap-2">
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">In Processing</span>
+<span class="material-symbols-outlined text-[16px]">pending_actions</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">118</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant leading-none">files active</span>
+</div>
+</div>
+<div class="bg-error-container/20 p-space-sm rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-error">
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">Bottlenecks</span>
+<span class="material-symbols-outlined text-[16px]">timer_off</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-sm text-headline-sm font-bold text-error">5 urgent</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant leading-none">&gt;48h threshold</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Endorsed</span>
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">42</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant leading-none">released today</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-gutter pt-space-xs flex flex-col gap-space-sm">
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-secondary">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full h-11 pl-10 pr-4 bg-surface-container-lowest text-on-surface placeholder:text-outline text-body-sm font-body-md rounded-lg shadow-sm focus:outline-none focus:bg-surface-container-low transition-colors" placeholder="Search Matricule (CAT-XX), student name, slip #..." type="text"/>
+</div>
+<div class="flex overflow-x-auto gap-space-xs pb-1 -mx-gutter px-gutter no-scrollbar">
+<button class="shrink-0 h-8 px-3.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span>All Requests</span>
+<span class="px-1.5 py-0.2 bg-on-primary/20 rounded-full text-[10px]">118</span>
+</button>
+<button class="shrink-0 h-8 px-3.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm flex items-center gap-1 hover:text-primary shadow-sm">
+<span>Transcripts</span>
+<span class="text-on-surface-variant text-[10px]">48</span>
+</button>
+<button class="shrink-0 h-8 px-3.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm flex items-center gap-1 hover:text-primary shadow-sm">
+<span>Degree Attestations</span>
+<span class="text-on-surface-variant text-[10px]">34</span>
+</button>
+<button class="shrink-0 h-8 px-3.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm flex items-center gap-1 hover:text-primary shadow-sm">
+<span>HND Certifications</span>
+<span class="text-on-surface-variant text-[10px]">22</span>
+</button>
+<button class="shrink-0 h-8 px-3.5 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm flex items-center gap-1 hover:text-primary shadow-sm">
+<span>Clearance Quitus</span>
+<span class="text-on-surface-variant text-[10px]">14</span>
+</button>
+</div>
+<div class="flex overflow-x-auto gap-space-xs pb-1 -mx-gutter px-gutter no-scrollbar">
+<button class="shrink-0 h-7 px-3 rounded bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider font-bold">
+        All Statuses
+      </button>
+<button class="shrink-0 h-7 px-3 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider hover:text-primary">
+        In Dean Review
+      </button>
+<button class="shrink-0 h-7 px-3 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider hover:text-primary">
+        Awaiting VC Stamp
+      </button>
+<button class="shrink-0 h-7 px-3 rounded bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider hover:text-primary">
+        Ready for Collection
+      </button>
+</div>
+</div>
+<div class="px-gutter pt-space-md flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden">
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-xs flex-wrap">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-primary font-code-tracking text-code-tracking">
+              CAT-22U-0492
+            </span>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider font-bold">
+              Seal Required
+            </span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>SLA: 3h remaining</span>
+</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Academic Transcript (B.Sc Computer Science)</div>
+<div class="flex items-center gap-2 mt-1">
+<img class="w-7 h-7 rounded-full object-cover shrink-0" data-alt="Official photographic identification portrait of male student Nformi Kenneth Shey in university uniform against neutral light background, passport style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbtKVTyGUCkvJf1k9tMzQoLiC0tVI6A_ZwLH0fyNXGye3PW8DqOjN_GagChVqLRhB1RASDWkH9EU2aal2tEVS3JCj4QZv4jP6W5pv2x1Tu5WBFinLPt89rRk93AsqU6EJulJrbUY06IuwUcw5auk69ndzI0hHdo9XbfpRl9vG-fre_dKKyhtPdFbBHtecU5NZFPnlrf3BarZRf8ZMp9N7H8nEUvXe_hx_h-ck_RJ0"/>
+<div class="font-body-md text-body-md text-on-surface font-semibold truncate">
+              Nformi Kenneth Shey
+              <span class="font-body-sm text-body-sm text-on-surface-variant font-normal"> • Faculty of Science &amp; Technology (L300)</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-space-xs">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5 shrink-0">meeting_room</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Custodian Desk</span>
+<div class="flex items-center justify-between gap-2">
+<span class="font-body-sm text-body-sm text-primary font-semibold truncate">Dean's Office, Science Complex (Dr. Asaba)</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant shrink-0">45m ago</span>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-2 pt-1">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5 shrink-0">next_plan</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Next Station</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Vice-Chancellor Secretariat for institutional endorsement</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container px-space-md py-space-sm flex items-center justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<button class="h-9 px-3 rounded bg-surface-container-lowest text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">swap_horiz</span>
+<span>Reassign</span>
+</button>
+<button class="h-9 px-3 rounded bg-surface-container-lowest text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">sms</span>
+<span>SMS Alert</span>
+</button>
+</div>
+<button class="h-9 px-4 rounded bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm hover:bg-primary-container transition-colors">
+<span>Endorse &amp; Transmit</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden">
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-xs flex-wrap">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-primary font-code-tracking text-code-tracking">
+              CAT-21H-0184
+            </span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm uppercase tracking-wider font-bold">
+              Clearance Verified
+            </span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+<span>SLA: 6h remaining</span>
+</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Degree Attestation &amp; Diploma</div>
+<div class="flex items-center gap-2 mt-1">
+<img class="w-7 h-7 rounded-full object-cover shrink-0" data-alt="Official institutional registry profile headshot of female graduate Lum Brenda Che smiling composedly in academic surroundings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-iGjkMJZXaeAEq2Z_uTnLpWSMA41ElXr2mlz1heazsvuWvjh0f6XCzm5ypTxFqV4WAq08FHw6baBo2sfAognE3dvWELVZQZhMEKj7_iM3sSdZMIOk887Rwa4tl9w4KV-Wh4fk0ZET_RB0MxLIDf-fM8qQk4x1R77WLEpgajMx4_3QqJnH4gHPF-9ehODBPLHsiX7hL888EdgbDgwQykKFt4qGLB8zJbuUd_l_hlw"/>
+<div class="font-body-md text-body-md text-on-surface font-semibold truncate">
+              Lum Brenda Che
+              <span class="font-body-sm text-body-sm text-on-surface-variant font-normal"> • Faculty of Health &amp; Medical Sciences (Nursing)</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-space-xs">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5 shrink-0">meeting_room</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Custodian Desk</span>
+<div class="flex items-center justify-between gap-2">
+<span class="font-body-sm text-body-sm text-primary font-semibold truncate">Central Library &amp; Records Office</span>
+<span class="font-label-sm text-[11px] text-secondary-fixed-dim bg-primary/10 px-1.5 rounded font-bold shrink-0">Quitus Cleared</span>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-2 pt-1">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5 shrink-0">next_plan</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Next Station</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Registrar Seal &amp; dry stamp application</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container px-space-md py-space-sm flex items-center justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<button class="h-9 px-3 rounded bg-surface-container-lowest text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">swap_horiz</span>
+<span>Reassign</span>
+</button>
+<button class="h-9 px-3 rounded bg-surface-container-lowest text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">sms</span>
+<span>SMS Alert</span>
+</button>
+</div>
+<button class="h-9 px-4 rounded bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm hover:bg-primary-container transition-colors">
+<span>Endorse &amp; Transmit</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm flex flex-col overflow-hidden">
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between gap-space-xs flex-wrap">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-primary font-code-tracking text-code-tracking">
+              CAT-23B-0912
+            </span>
+<span class="px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm uppercase tracking-wider font-bold">
+              Payment Audit
+            </span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+<span>SLA: Overdue (+4h)</span>
+</div>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Higher National Diploma (HND) Certificate</div>
+<div class="flex items-center gap-2 mt-1">
+<img class="w-7 h-7 rounded-full object-cover shrink-0" data-alt="University registry identification portrait of male student Tanjong Elvis Mbah dressed formally against studio neutral backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp9z-KQ50F8eWUzo4ntxYEN7kZD61cTrX3n-pK_eo3zVmhNG_SHdPIqht0t9H3QvbpQDkZJcy2RsfI-YoNaEVh3hSi0vUDNuD6eOIrh9DWObQJCREojyJoiWk3zv5hhZeF3wo741DqLwgeHvwpoiXwQPAmji2N8Ljjqs_m0HXlYq2Su0wbC2k3GndIID0yFGHpA_6FwStbLnPWVurCB9PCcQ_uWSWA1MiQimeVsiM"/>
+<div class="font-body-md text-body-md text-on-surface font-semibold truncate">
+              Tanjong Elvis Mbah
+              <span class="font-body-sm text-body-sm text-on-surface-variant font-normal"> • HND Programs (Accounting &amp; Finance)</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-space-xs">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5 shrink-0">meeting_room</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Custodian Desk</span>
+<div class="flex items-center justify-between gap-2">
+<span class="font-body-sm text-body-sm text-primary font-semibold truncate">Bursar &amp; Accounts Office</span>
+<span class="font-body-sm text-[11px] text-error font-semibold shrink-0">15,000 CFAF pending</span>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-2 pt-1">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5 shrink-0">next_plan</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Next Station</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">Dispatch to HND Coordination Center</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container px-space-md py-space-sm flex items-center justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<button class="h-9 px-3 rounded bg-surface-container-lowest text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">swap_horiz</span>
+<span>Reassign</span>
+</button>
+<button class="h-9 px-3 rounded bg-surface-container-lowest text-secondary hover:text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">sms</span>
+<span>SMS Alert</span>
+</button>
+</div>
+<button class="h-9 px-4 rounded bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm hover:bg-primary-container transition-colors">
+<span>Endorse &amp; Transmit</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-gutter pt-space-lg">
+<div class="bg-surface-container p-space-md rounded-xl flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[15px] font-bold text-primary">Daily Batch Export</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Generate PDF audit slip for Registrar's register</span>
+</div>
+</div>
+<button class="h-9 px-3.5 rounded bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[16px]">download</span>
+<span>Export</span>
+</button>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary font-bold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-0.5 min-w-[70px] h-14 text-secondary hover:text-primary transition-colors" data-path="hub" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Hub</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[70px] h-14 text-secondary hover:text-primary transition-colors" data-path="tracking" href="#"><span class="material-symbols-outlined text-[22px]">sync_alt</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Tracking</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[70px] h-14 transition-colors text-primary font-bold" data-path="requests" href="#"><span class="material-symbols-outlined text-[22px]">description</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Requests</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[70px] h-14 text-secondary hover:text-primary transition-colors" data-path="audits" href="#"><span class="material-symbols-outlined text-[22px]">fact_check</span><span class="font-label-sm text-label-sm uppercase tracking-wider">Audits</span></a></div></nav></body></html>
